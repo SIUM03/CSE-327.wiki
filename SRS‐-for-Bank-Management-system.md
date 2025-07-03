@@ -131,6 +131,7 @@ and data backups
 
 
 ### 2.1.2 Bank Employees (Tellers, Accountants, Managers):
+
 ●
 Perform daily transactions (deposits, withdrawals, transfers)
 
@@ -139,16 +140,220 @@ records
 
 ●Generate and review operational reports
 
-2.1.3 Customers (End Users):
-●
-●
+### 2.1.3 Customers (End Users):
+
 ●
 Use the system (web or mobile interface) to check balances, transfer
 funds, and view transaction history
+
+●
 Must authenticate using secure login mechanisms
+
+●
 Receive notifications and digital receipts for all activities
-2.2 User Needs
-2.2.1 Bank Customer Needs
+
+## 2.2 User Needs
+### 2.2.1 Bank Customer Needs
 As a bank customer,
+
 • I want to log in securely so that I can access my bank account without
 worrying about unauthorized access.
+
+• I want to see my account details and balance anytime so that I can
+manage my money properly.
+
+• I want to transfer money to other accounts easily so that I can send funds
+to friends, family, or other bank accounts.
+
+• I want to check my transaction history so that I can keep track of my
+expenses and income.
+
+• I want quick support from the bank if I face any problem so that my issues
+get resolved smoothly.
+
+### 2.2.2 Bank Staff (Tellers/Officers) Needs:
+As a bank employee.
+
+• I want to manage customer information so that I can help customers with
+account updates or issues.
+
+• I want to handle deposits and withdrawals quickly so that customers don’t
+have to wait long.
+
+• I want to check account balances and transaction history in real-time so
+that I can provide accurate information to customers.
+
+### 2.2.3 Administrator Needs:
+As an Admin,
+
+• I want to have full control over the system so that I can manage users,
+accounts, and monitor system activities.
+
+• I want to enforce security policies so that customer data stays safe and
+protected.
+
+• I want to generate reports for regulatory purposes so that the bank stays compliant with laws.
+
+## 2.3 Operating Environment
+### 2.3.1 Hardware Environment:
+As a user of the system, I can access it from:
+
+• A desktop or laptop with basic configurations (e.g., Intel Core i3/i5, 8GB
+RAM)
+
+• A mobile device like smartphones or tablets to use banking services on the
+go
+
+### 2.3.2 Software Environment :
+As a system user, I can access the Banking Management System through:
+
+• Web browsers like Chrome, Firefox, Edge, or Safari 
+• Operating systems like Windows 10/11, macOS, 
+
+As an Admin or Developer, I can use MySQL or
+PostgreSQL databases for secure data storage.
+
+### 2.3.3 Network and Security Environment:
+As a user, I need a stable internet connection (minimum 5 Mbps) so that I
+can use the system without delays. As an Admin, I want the system to use
+SSL/TLS encryption so that user data stays secure during transactions. As a
+security team member, I can implement firewalls and multi-factor
+authentication to protect the system from threats
+## 2.4 Constraints
+### 2.4.1 Technical Constraints:
+As a Developer, I can only use secure and approved technologies for building
+the system to avoid vulnerabilities. As an Admin, I can ensure that the system
+works with existing banking infrastructure to avoid compatibility issues.
+
+### 2.4.2 Regulatory Constraints:
+As a Bank employee, I must follow all government rules like KYC (Know Your
+Customer) and AML (Anti-Money Laundering) to stay compliant. As an Admin, I
+can generate reports to meet legal requirements.
+
+### 2.4.3 Time Constraints :
+As a Project Manager, I can set deadlines for each phase (design,
+development, testing) so that the project finishes on time.
+### 2.4.4 Budget Constraints:
+
+As an organization, we can only spend within the approved budget for
+development, deployment, and maintenance.
+### 2.4.5 Resource Constraints:
+As a Development Team, we need experienced people in banking software
+and cybersecurity to complete the project successfully. As an organization, we
+must ensure proper servers, network equipment, and tools are available to run
+the system smoothly.
+
+# 3. Requirements
+## 3.1 Functional Requirements
+The functional requirements describe the specific behaviors and operations the
+Bank Management System must perform to support business needs:
+### 3.1.1 Account Management:
+
+●
+Allow authorized staff to create, update, deactivate, and close customer
+accounts.
+
+●
+Validate customer identity using national ID or official documents during
+account creation.
+
+
+### 3.1.2 Customer Information Management:
+
+●
+Store, retrieve, and update personal and financial data for each customer.
+
+●
+Allow advanced search of customer records using account number, name,
+or NID.
+
+### 3.1.3 Deposit and Withdrawal Handling:
+
+●
+Enable customers to deposit or withdraw money via teller, ATM, or online portal.
+
+●
+Validate account balance during withdrawal and log each transaction with a
+time stamp.
+
+### 3.1.4 Fund Transfer:
+
+●
+Support internal (within the same bank) and external (to other banks) fund
+transfers.
+
+●
+Require OTP or 2FA confirmation for each transfer and generate
+confirmation receipt.
+
+### 3.1.5 Transaction History and Balance Inquiry:
+●
+Provide customers with real-time access to their balance and transaction
+logs.
+
+●
+Include filters for date range, amount, and transaction type.
+
+### 3.1.6 Authentication and Security:
+
+●
+Require secure login using username and password.
+
+●
+Support two-factor authentication and role-based access control.
+
+### 3.1.7 Report Generation:
+●
+Generate daily, weekly, and monthly financial reports for management.
+
+●
+Export reports in PDF, Excel, or CSV format.
+## 3.2 Non-Functional Requirements
+These define system quality attributes, performance expectations, and
+operational standards:
+### 3.2.1 Performance Requirements:
+●
+The system should respond to user actions within 2 seconds under normal
+conditions.
+
+●
+Capable of handling 1000+ concurrent users without performance
+degradation.
+
+### 3.2.2 Security Requirements:
+●
+All sensitive data must be encrypted during transmission and storage.
+
+●
+Implement firewalls, intrusion detection systems, and regular vulnerability
+scans.
+### 3.2.3 Usability Requirements:
+
+●
+Provide an intuitive and responsive user interface accessible via desktop
+and mobile.
+
+●
+The system should be operable by users with basic computer literacy.
+### 3.2.4 Availability Requirements:
+
+●
+Ensure 99.99% uptime with automated failover and recovery systems.
+
+●
+Perform regular backups and system health checks.
+### 3.2.5 Compatibility Requirements:
+●
+The system should run on all major browsers (Chrome, Firefox, Edge) and
+OS (Windows, Linux, macOS).
+
+●
+Support integration with SMS/email notification systems and third-party
+payment APIs.
+### 3.2.6 Maintainability & Scalability:
+●
+Modular architecture to allow updates and addition of features with minimal
+downtime.
+
+●
+Easily scalable to accommodate future branches and growing user base.
