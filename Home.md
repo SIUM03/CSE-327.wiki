@@ -1,4 +1,4 @@
-Welcome to the # Bankii- A full banking management system !
+# Welcome to the Bankii- A full banking management system !
 
 ###  Team name: 
 
