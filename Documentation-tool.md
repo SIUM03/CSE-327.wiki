@@ -16,5 +16,7 @@ Doxygen is a powerful, open-source documentation tool that generates professiona
 
 ### Disadvantages of Using Doxygen
 1.Requires proper code commenting — Documentation quality depends on how well the source code is documented
+
 2. Setup can be tricky for beginners — Initial configuration files may seem complex
+
 3. Limited GUI features — Mostly works through configuration files and command-line, GUI options are basic
