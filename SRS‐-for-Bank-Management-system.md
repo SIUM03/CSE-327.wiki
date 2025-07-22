@@ -243,9 +243,10 @@ and cybersecurity to complete the project successfully. As an organization, we
 must ensure proper servers, network equipment, and tools are available to run
 the system smoothly.
 
-# 3. Requirements
-### 3.1 Functional Requirements
-🔹 Account Management
+### 3. Requirements
+## 3.1 Functional Requirements
+# Account Management:
+
 As a user
 I want to create, update, or delete my bank account
 so that I can manage my banking profile as needed.
@@ -258,7 +259,7 @@ User can view, update, or close the account.
 
 Admin can review and approve account creation or closure requests.
 
-🔹 Customer Information Management
+ # Customer Information Management:
 As a bank employee
 I want to manage customer records
 so that customer data is accurate and up-to-date.
@@ -271,7 +272,8 @@ All updates must be logged with timestamp.
 
 Admin access required for deleting any record.
 
-🔹 Deposit and Withdrawal Handling
+# Deposit and Withdrawal Handling:
+
 As a customer
 I want to deposit or withdraw money from my bank account
 so that I can manage my funds easily.
@@ -286,7 +288,8 @@ System updates account balance immediately.
 
 Transactions are logged with date and time.
 
-🔹 Fund Transfer
+# Fund Transfer: 
+
 As a customer
 I want to transfer money from my account to another user’s account
 so that I can send money securely and quickly.
@@ -301,7 +304,8 @@ Both users receive transfer notifications via email/SMS.
 
 Transfer is recorded in transaction history.
 
-🔹 Transaction History
+# Transaction History:
+
 As a customer
 I want to view my full transaction history
 so that I can track and verify my financial activities.
@@ -314,7 +318,8 @@ Transactions are shown with accurate date, time, and status.
 
 Users can filter by date range or transaction type.
 
-🔹 Balance Enquiry
+# Balance Enquiry:
+
 As a customer
 I want to check my account balance
 so that I can be aware of my current financial status.
@@ -327,7 +332,8 @@ Request must be verified by secure login.
 
 Balance shown with timestamp and account summary.
 
-🔹 Authentication and Security
+# Authentication and Security:
+
 As a user
 I want my account to be secured
 so that unauthorized access is prevented.
@@ -342,7 +348,7 @@ Unauthorized attempts are blocked and logged.
 
 Session timeout enforced after inactivity.
 
-🔹 Report Generation
+# Report Generation:
 As a bank manager
 I want to generate financial and user activity reports
 so that I can analyze performance and ensure compliance.
@@ -356,15 +362,18 @@ Reports are downloadable in PDF or Excel format.
 Filters available: date range, account type, branch, transaction type.
 
 Access restricted to authorized users only.
-### 3.2 Non-Functional Requirements
-✅ Performance Requirements
+
+## 3.2 Non-Functional Requirements
+Performance Requirements:
+
 System must support up to 1000 simultaneous users without slowdowns.
 
 Balance checks and transaction updates must respond within 2 seconds.
 
 Daily report generation should complete within 10 seconds.
 
-🔒 Security Requirements
+# Security Requirements:
+
 Secure login system with hashed password storage.
 
 Role-based access control for customers, staff, and admin.
@@ -373,14 +382,16 @@ Sensitive data encrypted in storage and during transmission.
 
 Audit trail maintained for all critical operations.
 
-⚠️ Error Handling
+#  Error Handling:
+
 System must display user-friendly messages for failed transactions.
 
 All failures (e.g., network, input validation) must log error details.
 
 Ensure no partial updates (e.g., no balance deduction if transfer fails).
 
-🛡️ Safety Requirements
+# Safety Requirements:
+
 Ensure no financial data is exposed through errors or logs.
 
 Ensure session logout upon detection of suspicious activity.
