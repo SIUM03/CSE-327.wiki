@@ -364,7 +364,8 @@ Filters available: date range, account type, branch, transaction type.
 Access restricted to authorized users only.
 
 ## 3.2 Non-Functional Requirements
-Performance Requirements:
+
+# Performance Requirements:
 
 System must support up to 1000 simultaneous users without slowdowns.
 
