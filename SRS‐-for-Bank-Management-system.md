@@ -244,116 +244,145 @@ must ensure proper servers, network equipment, and tools are available to run
 the system smoothly.
 
 # 3. Requirements
-## 3.1 Functional Requirements
-The functional requirements describe the specific behaviors and operations the
-Bank Management System must perform to support business needs:
-### 3.1.1 Account Management:
+### 3.1 Functional Requirements
+🔹 Account Management
+As a user
+I want to create, update, or delete my bank account
+so that I can manage my banking profile as needed.
 
-●
-Allow authorized staff to create, update, deactivate, and close customer
-accounts.
+Confirmation
 
-●
-Validate customer identity using national ID or official documents during
-account creation.
+User must provide personal details: name, date of birth, NID/passport/birth certificate number, address, contact number, and email.
 
+User can view, update, or close the account.
 
-### 3.1.2 Customer Information Management:
+Admin can review and approve account creation or closure requests.
 
-●
-Store, retrieve, and update personal and financial data for each customer.
+🔹 Customer Information Management
+As a bank employee
+I want to manage customer records
+so that customer data is accurate and up-to-date.
 
-●
-Allow advanced search of customer records using account number, name,
-or NID.
+Confirmation
 
-### 3.1.3 Deposit and Withdrawal Handling:
+Employee can view and update customer details.
 
-●
-Enable customers to deposit or withdraw money via teller, ATM, or online portal.
+All updates must be logged with timestamp.
 
-●
-Validate account balance during withdrawal and log each transaction with a
-time stamp.
+Admin access required for deleting any record.
 
-### 3.1.4 Fund Transfer:
+🔹 Deposit and Withdrawal Handling
+As a customer
+I want to deposit or withdraw money from my bank account
+so that I can manage my funds easily.
 
-●
-Support internal (within the same bank) and external (to other banks) fund
-transfers.
+Confirmation
 
-●
-Require OTP or 2FA confirmation for each transfer and generate
-confirmation receipt.
+System checks if deposit/withdrawal amount is positive.
 
-### 3.1.5 Transaction History and Balance Inquiry:
-●
-Provide customers with real-time access to their balance and transaction
-logs.
+Withdrawal requests are denied if the amount exceeds balance.
 
-●
-Include filters for date range, amount, and transaction type.
+System updates account balance immediately.
 
-### 3.1.6 Authentication and Security:
+Transactions are logged with date and time.
 
-●
-Require secure login using username and password.
+🔹 Fund Transfer
+As a customer
+I want to transfer money from my account to another user’s account
+so that I can send money securely and quickly.
 
-●
-Support two-factor authentication and role-based access control.
+Confirmation
 
-### 3.1.7 Report Generation:
-●
-Generate daily, weekly, and monthly financial reports for management.
+System verifies both sender and recipient accounts.
 
-●
-Export reports in PDF, Excel, or CSV format.
-## 3.2 Non-Functional Requirements
-These define system quality attributes, performance expectations, and
-operational standards:
-### 3.2.1 Performance Requirements:
-●
-The system should respond to user actions within 2 seconds under normal
-conditions.
+Amount must be less than or equal to available balance.
 
-●
-Capable of handling 1000+ concurrent users without performance
-degradation.
+Both users receive transfer notifications via email/SMS.
 
-### 3.2.2 Security Requirements:
-●
-All sensitive data must be encrypted during transmission and storage.
+Transfer is recorded in transaction history.
 
-●
-Implement firewalls, intrusion detection systems, and regular vulnerability
-scans.
-### 3.2.3 Usability Requirements:
+🔹 Transaction History
+As a customer
+I want to view my full transaction history
+so that I can track and verify my financial activities.
 
-●
-Provide an intuitive and responsive user interface accessible via desktop
-and mobile.
+Confirmation
 
-●
-The system should be operable by users with basic computer literacy.
-### 3.2.4 Availability Requirements:
+System displays all deposits, withdrawals, and transfers.
 
-●
-Ensure 99.99% uptime with automated failover and recovery systems.
+Transactions are shown with accurate date, time, and status.
 
-●
-Perform regular backups and system health checks.
-### 3.2.5 Compatibility Requirements:
-●
-The system should run on all major browsers (Chrome, Firefox, Edge) and
-OS (Windows, Linux, macOS).
+Users can filter by date range or transaction type.
 
-●
-Support integration with SMS/email notification systems and third-party
-payment APIs.
-### 3.2.6 Maintainability & Scalability:
-●
-Modular architecture to allow updates and addition of features with minimal
-downtime.
+🔹 Balance Enquiry
+As a customer
+I want to check my account balance
+so that I can be aware of my current financial status.
 
-●
-Easily scalable to accommodate future branches and growing user base.
+Confirmation
+
+System fetches and displays the latest balance.
+
+Request must be verified by secure login.
+
+Balance shown with timestamp and account summary.
+
+🔹 Authentication and Security
+As a user
+I want my account to be secured
+so that unauthorized access is prevented.
+
+Confirmation
+
+Users must log in using secure credentials (username/password).
+
+System enforces password strength and 2FA (if enabled).
+
+Unauthorized attempts are blocked and logged.
+
+Session timeout enforced after inactivity.
+
+🔹 Report Generation
+As a bank manager
+I want to generate financial and user activity reports
+so that I can analyze performance and ensure compliance.
+
+Confirmation
+
+System generates reports for transactions, balances, and user activity.
+
+Reports are downloadable in PDF or Excel format.
+
+Filters available: date range, account type, branch, transaction type.
+
+Access restricted to authorized users only.
+### 3.2 Non-Functional Requirements
+✅ Performance Requirements
+System must support up to 1000 simultaneous users without slowdowns.
+
+Balance checks and transaction updates must respond within 2 seconds.
+
+Daily report generation should complete within 10 seconds.
+
+🔒 Security Requirements
+Secure login system with hashed password storage.
+
+Role-based access control for customers, staff, and admin.
+
+Sensitive data encrypted in storage and during transmission.
+
+Audit trail maintained for all critical operations.
+
+⚠️ Error Handling
+System must display user-friendly messages for failed transactions.
+
+All failures (e.g., network, input validation) must log error details.
+
+Ensure no partial updates (e.g., no balance deduction if transfer fails).
+
+🛡️ Safety Requirements
+Ensure no financial data is exposed through errors or logs.
+
+Ensure session logout upon detection of suspicious activity.
+
+Prevent system misuse by applying transaction limits.
