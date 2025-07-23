@@ -1,1 +1,1 @@
-[Class diagram.pdf](https://github.com/user-attachments/files/21392201/Class.diagram.pdf)
+![](https://github.com/SIUM03/CSE-327/blob/main/Assets/Class%20Diagram.png)
