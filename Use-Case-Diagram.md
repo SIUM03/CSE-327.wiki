@@ -1,1 +1,2 @@
-<img width="346" height="823" alt="image" src="https://github.com/user-attachments/assets/d3c889fa-64b9-415b-aed9-f44d9a596a4c" />
+# Use Case diagram
+![](https://github.com/SIUM03/CSE-327/blob/main/Assets/Use%20case%20Diagram.PNG)
