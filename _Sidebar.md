@@ -5,11 +5,9 @@
 
 [![](https://github.com/SIUM03/CSE-327/blob/main/Assets/Look.png)](https://github.com/SIUM03/CSE-327/blob/main/Assets/Screenshot%202025-07-23%20at%208.58.46%E2%80%AFPM.png)
 
-# 3.Use Case Diagram for Banking Management System
+### 3. Use Case Diagram for Banking Management System
 
-This diagram shows the interaction between actors and the system:
-- **Customer**: can create account, transfer money, etc.
-- **Employee**: approves transactions and verifies KYC.
-- **Admin**: manages employees and views reports.
+[![A Closer Look](https://github.com/SIUM03/CSE-327/blob/main/Assets/35bc1c9e-05a7-44ef-acbe-6f192b85be7b.png?raw=true)](./Use-Case-Diagram)
 
-![Use Case Diagram](https://github.com/SIUM03/CSE-327/blob/main/Assets/Class.Diagram.png?raw=true)
+This diagram shows the interaction between Customer, Employee, and Admin in the system.
+
