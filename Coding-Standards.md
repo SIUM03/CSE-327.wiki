@@ -1,11 +1,9 @@
-# 🧾 Written by: **Montasir Mahmud Saykat**
 
 
----
 
 ### ✅ **Banking Management System Coding Standards Summary**
 
-**Languages:** HTML, CSS, PHP, JavaScript
+**Languages:** HTML, CSS, PHP,
 **Standards:** Airbnb (HTML, CSS, JS), PSR-1 & PSR-12 (PHP)
 
 ---
@@ -81,41 +79,6 @@
 
 ---
 
-## ⚙️ JavaScript (Airbnb Style Guide)
-
-**Rules & Examples:**
-
-* ✅ **Use `use strict` mode**
-
-  ```javascript
-  'use strict';
-  ```
-
-* ✅ **Use `const` and `let`, not `var`**
-
-  ```javascript
-  const interestRate = 0.05;
-  let accountBalance = 10000;
-  ```
-
-* ✅ **Use arrow functions**
-
-  ```javascript
-  const calculateBalance = (amount, fee) => amount - fee;
-  ```
-
-* ✅ **Use descriptive variable and function names**
-
-  ```javascript
-  const getAccountSummary = (userId) => { /* ... */ };
-  ```
-
-* ✅ **Always use semicolons**
-
-  ```javascript
-  let name = "User";
-  console.log(name);
-  ```
 
 * ✅ **Indentation:** 2 spaces
 
