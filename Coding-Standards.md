@@ -4,7 +4,7 @@
 ### ✅ **Banking Management System Coding Standards Summary**
 
 **Languages:** HTML, CSS, PHP,
-**Standards:** Airbnb (HTML, CSS, JS), PSR-1 & PSR-12 (PHP)
+**Standards:** Airbnb (HTML, CSS),  PSR-12 (PHP)
 
 ---
 
