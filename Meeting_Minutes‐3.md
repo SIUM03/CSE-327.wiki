@@ -18,7 +18,7 @@
 
 | Action | Allocated Team Member(s) | Deadline |
 |--------|--------------------------|----------|
-| Fix identified bugs | AW | 13-Aug-2025 |
+| Fix identified bugs | AW,TA | 13-Aug-2025 |
 | Apply approved feature changes | AS,MS | 13-Aug-2025 |
 
 
