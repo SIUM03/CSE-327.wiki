@@ -1,7 +1,7 @@
 # 📝 Meeting Agenda
 
 **Date:** 12-08-2025 
-**Time:** 10:00 PM 
+**Time:** 09:00 PM 
 **Platform:** Discord  
 **Attendees:** TA, AS, MS, AW
 
@@ -12,7 +12,7 @@ Next day we will complite our project.
 
 ### Discussion:
 
-Push the project to the main brance.
+Discuss about project. Fix problem of teammeats and fix bug. 
 
 ### General Items:
 
