@@ -1,6 +1,6 @@
 # 📝 Meeting Agenda
 
-**Date:** 11-08-2025 
+**Date:** 12-08-2025 
 **Time:** 10:00 PM 
 **Platform:** Discord  
 **Attendees:** TA, AS, MS, AW
