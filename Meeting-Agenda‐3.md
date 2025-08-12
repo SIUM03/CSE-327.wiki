@@ -10,7 +10,7 @@
 Next day we will complite our project.
 
 
-### Decisions:
+### Discussion:
 
 Push the project to the main brance.
 
