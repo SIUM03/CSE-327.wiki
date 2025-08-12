@@ -1,4 +1,4 @@
-# 📝 Meeting Agenda: SDS Preparation for Bank Management System
+# 📝 Meeting Agenda
 
 **Date:** 11-08-2025 
 **Time:** 10:00 PM 
