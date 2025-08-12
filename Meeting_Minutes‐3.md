@@ -1,6 +1,6 @@
 # Meeting_Minutes-3
 
-**Date/Location:** 12-Aug-2025, Online (Zoom)  
+**Date/Location:** 12-Aug-2025, Online (Google Meet)  
 **Attendees:** Saykat (MS), Ananto Shariar (AS), Abdul wadud Sium (AW)  
 **Start Time:** 9:00 PM  
 **End Time:** 10:30 PM  
