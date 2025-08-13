@@ -1,9 +1,9 @@
 Date/Location: 13-Aug-2025, Discord Attendees: MD ABDUL WADUD (AW), Ananto Shariar (AS),Tesha Akter (TA), Montasir Mahmud Saykat (MS) Start Time: 12.00pm End Time: 2.pm
 
-Decisions:
+**Decisions:**
 Unit testing tool for the project.
 
-Action:
+**Action:**
 ## Complete Coding for each function
 
 | Action | Allocated team member(s) | Complete |
