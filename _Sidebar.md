@@ -9,7 +9,7 @@
 
 [![](https://github.com/SIUM03/CSE-327/blob/main/Assets/Look.png)](https://github.com/SIUM03/CSE-327/blob/main/Assets/Use%20case%20Diagram.PNG)
 
-# $. Sequence Diagram 
+# 4. Sequence Diagram 
 
 [![](https://github.com/SIUM03/CSE-327/blob/main/Assets/Look.png)](https://github.com/user-attachments/assets/fe72bac8-5ee2-4c58-b4c0-f90ba5cb677d)
 
